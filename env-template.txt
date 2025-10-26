@@ -1,0 +1,22 @@
+# Oil Change Shop Backend Environment Variables
+# Copy this file to .env and update the values
+
+# Server Configuration
+PORT=5000
+
+# Database Configuration
+DB_HOST=localhost
+DB_USER=root
+DB_PASSWORD=your_mysql_password_here
+DB_NAME=oil_change_shop
+
+# JWT Secret Key (use a strong, random secret)
+JWT_SECRET=your_very_strong_jwt_secret_key_here_make_it_long_and_random
+
+# Example JWT Secret (DO NOT USE IN PRODUCTION):
+# JWT_SECRET=my_super_secret_jwt_key_that_is_very_long_and_secure_123456789
+
+# Database Connection String (alternative to individual DB variables)
+# DATABASE_URL=mysql://username:password@localhost:3306/oil_change_shop
+
+
